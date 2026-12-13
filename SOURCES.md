@@ -11,7 +11,7 @@ No file is copied from another tree as it is.
 
 | What | From | sha256 |
 | --- | --- | --- |
-| Linux 7.2.13 | cdn.kernel.org, `linux-7.2.13.tar.xz` | `08e7b0c4f2dd1971f972da274b5e589a98989390ac56acd7a1a5af922363ea6c` |
+| Linux 7.3.8 | cdn.kernel.org, `linux-7.3.8.tar.xz` | `92e118f37ec9971bb20f91144cc5907fac4af7899f60109681ce2462e0e22eec` |
 
 The build container (`docker/Dockerfile`) starts from Debian's `debian:trixie-slim` image and
 installs the compiler and tools from Debian's packages. Neither is pinned by digest; the kernel
